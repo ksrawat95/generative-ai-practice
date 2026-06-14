@@ -1,0 +1,10 @@
+# LLM Fine-Tuning Architectures
+
+## Parameter-Efficient Fine-Tuning (PEFT)
+Training a massive 70-Billion parameter model from scratch costs millions of dollars. AI Data Engineers use PEFT techniques to teach an existing model new tricks without retraining the whole brain.
+The most popular PEFT method is LoRA (Low-Rank Adaptation). Instead of updating the model's original massive neural network weights, LoRA freezes the original model and simply attaches a tiny, newly trained adapter to the side of it. This reduces the VRAM memory required for training by up to 90%, allowing engineers to fine-tune models on standard consumer GPUs.
+
+## RLHF vs Instruct Tuning
+To make a base model actually useful as a chat assistant, it goes through two phases:
+1. Supervised Instruct Tuning: The AI is shown thousands of exact Question/Answer pairs formatted in JSONL so it learns the "format" of being a helpful assistant.
+2. RLHF (Reinforcement Learning from Human Feedback): Humans interact with the AI and give "Thumbs Up" or "Thumbs Down" to its responses. An invisible "Reward Model" learns what humans prefer (like polite, concise answers) and adjusts the main AI's behavior to maximize human approval.

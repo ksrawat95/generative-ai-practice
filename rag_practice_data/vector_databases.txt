@@ -1,0 +1,10 @@
+# Vector Databases & Search Algorithms
+
+## The HNSW Algorithm
+Hierarchical Navigable Small World (HNSW) is the state-of-the-art algorithm used by modern Vector Databases like ChromaDB, Pinecone, and Qdrant.
+Unlike traditional databases that scan every row (which is impossible for millions of 384-dimensional vectors), HNSW builds a multi-layered graph. It drops your search query into the top layer to find the rough "neighborhood" of meaning, and then drills down into deeper layers to find the exact nearest neighbors. It trades a tiny bit of accuracy for massive speed.
+
+## Distance Metrics
+When an AI Data Engineer creates a vector index, they must choose how to measure "distance" between concepts.
+1. Cosine Similarity: Measures the angle between two vectors. This is the industry standard for text embeddings because it focuses purely on the "direction" of the meaning, completely ignoring the length of the document.
+2. L2 (Euclidean) Distance: Measures the physical straight-line distance with a ruler. It is rarely used for pure text RAG pipelines because a very long document and a very short document might mean the exact same thing, but L2 would view them as far apart due to their length difference.

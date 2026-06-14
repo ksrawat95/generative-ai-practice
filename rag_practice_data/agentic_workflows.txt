@@ -1,0 +1,11 @@
+# Agentic Workflows & Tool Calling
+
+## The ReAct Prompting Framework
+ReAct (Reason + Act) is the core architecture that turns a standard chatbot into an autonomous Agent.
+Instead of just answering a question immediately, the AI Data Engineer gives the LLM a strict system prompt that forces it into a loop:
+Thought -> Action -> Observation.
+For example, if asked "What is the weather in Tokyo?", the LLM outputs a Thought: "I don't know the weather. I need to use the weather API." It then outputs an Action: "Execute weather_tool(Tokyo)".
+
+## Function Calling (Tool Use)
+Modern models like Gemini and GPT-4 are trained natively on "Function Calling". When the AI decides it needs to take an Action, it doesn't just print text; it outputs a perfectly formatted JSON payload (like {"tool": "calculator", "args": {"equation": "5*5"}}). 
+The AI Data Engineer writes a Python backend that catches this JSON, runs the actual Python calculator script, and feeds the resulting Observation ("25") back to the LLM so it can formulate its final answer. Frameworks like LangGraph are often used to orchestrate these complex, multi-agent loops.

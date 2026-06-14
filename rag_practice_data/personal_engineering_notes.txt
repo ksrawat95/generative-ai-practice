@@ -1,0 +1,14 @@
+# Personal AI Engineering Notes
+*This is a living document of technical concepts I am mastering. I will append new sections as I build more projects.*
+
+## The Mathematics of Meaning (Vectors)
+I learned that computers cannot understand words, they only understand distance in a mathematical space. When I use the `all-MiniLM-L6-v2` model, it takes a paragraph of text and converts it into an array of exactly 384 floating-point numbers.
+These 384 numbers act like GPS coordinates. Words with similar meanings (like "Puppy" and "Dog") will have coordinates that are clustered very close together in this 384-dimensional space.
+
+## Searching the Space (Cosine vs L2)
+When building my ChromaDB vector database, I had to choose a distance metric. I chose `hnsw:space: cosine`. 
+Why Cosine? Because L2 (Euclidean) distance measures the physical length of the line between two points. If I have a massive 500-word paragraph about Dogs, and a tiny 5-word sentence about Dogs, L2 distance will calculate them as being far apart simply because one is longer. Cosine Similarity ignores the length entirely and only looks at the *angle* or *direction* of the vectors. This makes it infinitely better for semantic text search.
+
+## Building Resilient Pipelines (Fallbacks)
+APIs fail. I learned that relying solely on `gemini-2.5-flash` is dangerous because if the Google servers get overloaded and throw a 503 error, my application will crash.
+To prevent this, I wrap the generation call in a `try/except` block. If the primary model fails, the script silently catches the error and instantly routes the prompt to my backup model, `gemini-2.0-flash`. The user never even knows the first one failed. This is called High Availability (HA) engineering.
