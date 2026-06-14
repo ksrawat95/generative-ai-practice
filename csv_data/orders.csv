@@ -1,0 +1,501 @@
+order_id,customer_id,product_id,order_date,review_score,review_text
+1,98,2,2025-09-05 02:00,3,"It works okay, nothing special."
+2,84,31,2025-12-31 15:00,1,Terrible. Do not buy this.
+3,22,22,2025-04-16 05:00,2,Broke after a week of use.
+4,98,35,2025-04-26 05:00,5,"Absolutely amazing product, fast shipping!"
+5,2,28,2025-04-17 17:00,5,"Absolutely amazing product, fast shipping!"
+6,82,48,2026-01-01 05:00,3,"It works okay, nothing special."
+7,48,24,2025-01-01 21:00,4,"Good quality, but slightly overpriced."
+8,30,33,2025-03-03 14:00,2,Broke after a week of use.
+9,69,25,2025-06-30 09:00,3,"It works okay, nothing special."
+10,24,38,2025-09-04 07:00,5,"Absolutely amazing product, fast shipping!"
+11,61,38,2025-01-04 01:00,3,"It works okay, nothing special."
+12,79,9,2025-04-08 14:00,4,"Good quality, but slightly overpriced."
+13,95,11,2025-04-08 03:00,2,Broke after a week of use.
+14,74,20,2025-12-28 16:00,1,Terrible. Do not buy this.
+15,91,10,2025-11-19 13:00,5,"Absolutely amazing product, fast shipping!"
+16,10,30,2025-05-02 20:00,5,"Absolutely amazing product, fast shipping!"
+17,58,4,2025-12-17 11:00,5,"Absolutely amazing product, fast shipping!"
+18,94,43,2025-10-07 03:00,2,Broke after a week of use.
+19,56,31,2025-09-24 05:00,5,"Absolutely amazing product, fast shipping!"
+20,52,13,2025-08-21 16:00,3,"It works okay, nothing special."
+21,72,35,2025-08-15 06:00,3,"It works okay, nothing special."
+22,95,44,2025-09-28 00:00,2,Broke after a week of use.
+23,94,19,2025-10-02 07:00,3,"It works okay, nothing special."
+24,30,39,2025-01-20 14:00,5,"Absolutely amazing product, fast shipping!"
+25,16,40,2025-08-20 16:00,2,Broke after a week of use.
+26,7,1,2025-06-30 01:00,3,"It works okay, nothing special."
+27,99,15,2025-11-28 05:00,3,"It works okay, nothing special."
+28,93,2,2025-02-23 09:00,3,"It works okay, nothing special."
+29,87,27,2025-08-29 19:00,2,Broke after a week of use.
+30,97,13,2025-07-20 11:00,5,"Absolutely amazing product, fast shipping!"
+31,9,30,2025-10-05 06:00,4,"Good quality, but slightly overpriced."
+32,55,41,2025-03-13 14:00,2,Broke after a week of use.
+33,30,28,2025-12-28 03:00,2,Broke after a week of use.
+34,60,44,2025-11-20 02:00,2,Broke after a week of use.
+35,39,32,2025-10-13 16:00,2,Broke after a week of use.
+36,62,33,2025-11-24 15:00,3,"It works okay, nothing special."
+37,18,1,2025-09-22 10:00,5,"Absolutely amazing product, fast shipping!"
+38,32,49,2025-08-13 03:00,5,"Absolutely amazing product, fast shipping!"
+39,4,41,2025-04-08 13:00,5,"Absolutely amazing product, fast shipping!"
+40,12,33,2025-07-06 22:00,5,"Absolutely amazing product, fast shipping!"
+41,53,18,2025-10-27 15:00,3,"It works okay, nothing special."
+42,69,39,2025-09-02 17:00,2,Broke after a week of use.
+43,42,26,2025-01-23 22:00,3,"It works okay, nothing special."
+44,98,28,2025-11-04 08:00,1,Terrible. Do not buy this.
+45,37,47,2025-02-10 09:00,1,Terrible. Do not buy this.
+46,29,47,2025-11-15 06:00,3,"It works okay, nothing special."
+47,84,20,2025-10-03 12:00,3,"It works okay, nothing special."
+48,55,48,2025-08-29 11:00,4,"Good quality, but slightly overpriced."
+49,56,13,2025-05-19 17:00,5,"Absolutely amazing product, fast shipping!"
+50,57,34,2025-05-15 01:00,1,Terrible. Do not buy this.
+51,60,40,2025-12-19 10:00,3,"It works okay, nothing special."
+52,65,26,2025-02-14 02:00,4,"Good quality, but slightly overpriced."
+53,100,46,2025-07-19 19:00,4,"Good quality, but slightly overpriced."
+54,71,17,2025-05-04 14:00,2,Broke after a week of use.
+55,11,11,2025-06-12 02:00,4,"Good quality, but slightly overpriced."
+56,82,49,2025-08-25 13:00,3,"It works okay, nothing special."
+57,75,28,2025-07-24 06:00,5,"Absolutely amazing product, fast shipping!"
+58,83,6,2025-11-06 08:00,3,"It works okay, nothing special."
+59,16,22,2025-01-15 05:00,5,"Absolutely amazing product, fast shipping!"
+60,26,24,2025-10-23 06:00,4,"Good quality, but slightly overpriced."
+61,29,33,2025-12-23 01:00,1,Terrible. Do not buy this.
+62,28,1,2025-03-01 11:00,2,Broke after a week of use.
+63,95,14,2025-07-14 19:00,4,"Good quality, but slightly overpriced."
+64,49,36,2025-02-11 16:00,4,"Good quality, but slightly overpriced."
+65,42,36,2025-12-06 07:00,4,"Good quality, but slightly overpriced."
+66,56,10,2025-11-14 13:00,5,"Absolutely amazing product, fast shipping!"
+67,92,4,2025-10-18 20:00,2,Broke after a week of use.
+68,69,38,2025-11-14 02:00,3,"It works okay, nothing special."
+69,17,46,2025-07-23 16:00,3,"It works okay, nothing special."
+70,39,4,2025-08-11 21:00,3,"It works okay, nothing special."
+71,1,6,2025-12-14 06:00,5,"Absolutely amazing product, fast shipping!"
+72,68,2,2025-06-26 16:00,1,Terrible. Do not buy this.
+73,64,14,2025-12-27 19:00,2,Broke after a week of use.
+74,36,13,2025-09-02 04:00,5,"Absolutely amazing product, fast shipping!"
+75,1,18,2025-08-18 08:00,2,Broke after a week of use.
+76,71,26,2025-07-25 20:00,4,"Good quality, but slightly overpriced."
+77,63,30,2025-11-01 08:00,3,"It works okay, nothing special."
+78,71,18,2025-09-24 12:00,5,"Absolutely amazing product, fast shipping!"
+79,78,39,2025-09-15 17:00,2,Broke after a week of use.
+80,92,15,2025-02-08 11:00,5,"Absolutely amazing product, fast shipping!"
+81,77,16,2025-07-21 14:00,5,"Absolutely amazing product, fast shipping!"
+82,20,5,2025-05-09 17:00,4,"Good quality, but slightly overpriced."
+83,3,8,2025-08-15 10:00,4,"Good quality, but slightly overpriced."
+84,25,41,2025-05-13 06:00,2,Broke after a week of use.
+85,30,46,2025-06-04 23:00,1,Terrible. Do not buy this.
+86,60,25,2025-12-07 16:00,2,Broke after a week of use.
+87,67,32,2025-12-30 08:00,3,"It works okay, nothing special."
+88,11,47,2025-09-14 11:00,2,Broke after a week of use.
+89,1,10,2025-04-28 07:00,3,"It works okay, nothing special."
+90,60,5,2025-04-20 00:00,2,Broke after a week of use.
+91,62,6,2025-02-13 09:00,2,Broke after a week of use.
+92,23,13,2025-05-03 23:00,2,Broke after a week of use.
+93,19,49,2025-04-02 02:00,2,Broke after a week of use.
+94,84,22,2025-05-01 09:00,3,"It works okay, nothing special."
+95,92,32,2025-09-17 19:00,4,"Good quality, but slightly overpriced."
+96,41,46,2025-11-09 08:00,2,Broke after a week of use.
+97,72,23,2025-10-18 09:00,3,"It works okay, nothing special."
+98,2,18,2025-07-08 12:00,4,"Good quality, but slightly overpriced."
+99,62,50,2025-03-19 18:00,5,"Absolutely amazing product, fast shipping!"
+100,33,31,2025-06-08 18:00,4,"Good quality, but slightly overpriced."
+101,46,46,2025-03-22 20:00,3,"It works okay, nothing special."
+102,33,44,2025-12-17 01:00,4,"Good quality, but slightly overpriced."
+103,90,49,2025-08-31 16:00,2,Broke after a week of use.
+104,42,50,2025-12-11 18:00,3,"It works okay, nothing special."
+105,53,24,2025-04-13 18:00,5,"Absolutely amazing product, fast shipping!"
+106,47,42,2025-11-09 17:00,4,"Good quality, but slightly overpriced."
+107,57,47,2025-07-05 05:00,5,"Absolutely amazing product, fast shipping!"
+108,39,40,2025-03-12 08:00,3,"It works okay, nothing special."
+109,46,25,2025-12-04 01:00,3,"It works okay, nothing special."
+110,99,5,2025-08-17 07:00,4,"Good quality, but slightly overpriced."
+111,80,7,2025-11-14 18:00,2,Broke after a week of use.
+112,48,27,2025-04-05 00:00,2,Broke after a week of use.
+113,46,1,2025-07-08 00:00,4,"Good quality, but slightly overpriced."
+114,98,23,2025-01-10 01:00,1,Terrible. Do not buy this.
+115,24,21,2025-06-12 11:00,2,Broke after a week of use.
+116,52,48,2025-05-01 20:00,4,"Good quality, but slightly overpriced."
+117,61,19,2025-10-07 04:00,1,Terrible. Do not buy this.
+118,95,25,2025-01-19 17:00,2,Broke after a week of use.
+119,86,12,2025-01-24 14:00,4,"Good quality, but slightly overpriced."
+120,88,8,2025-07-16 11:00,3,"It works okay, nothing special."
+121,7,15,2025-12-27 14:00,3,"It works okay, nothing special."
+122,59,48,2025-10-02 10:00,4,"Good quality, but slightly overpriced."
+123,22,45,2025-04-23 22:00,4,"Good quality, but slightly overpriced."
+124,93,36,2025-02-12 15:00,4,"Good quality, but slightly overpriced."
+125,22,7,2025-10-19 00:00,3,"It works okay, nothing special."
+126,63,40,2025-09-17 04:00,3,"It works okay, nothing special."
+127,42,19,2025-03-25 19:00,3,"It works okay, nothing special."
+128,21,37,2025-10-27 19:00,2,Broke after a week of use.
+129,94,39,2025-03-07 20:00,5,"Absolutely amazing product, fast shipping!"
+130,89,16,2025-05-15 21:00,5,"Absolutely amazing product, fast shipping!"
+131,51,7,2025-10-09 18:00,2,Broke after a week of use.
+132,49,3,2025-12-11 15:00,5,"Absolutely amazing product, fast shipping!"
+133,27,48,2025-12-05 13:00,3,"It works okay, nothing special."
+134,18,21,2025-04-05 19:00,5,"Absolutely amazing product, fast shipping!"
+135,86,44,2025-04-25 08:00,3,"It works okay, nothing special."
+136,43,44,2025-09-05 00:00,4,"Good quality, but slightly overpriced."
+137,28,35,2025-10-13 13:00,2,Broke after a week of use.
+138,54,20,2025-05-11 00:00,3,"It works okay, nothing special."
+139,60,28,2025-01-29 16:00,2,Broke after a week of use.
+140,30,1,2025-02-10 10:00,1,Terrible. Do not buy this.
+141,64,28,2025-04-07 20:00,2,Broke after a week of use.
+142,87,7,2025-11-10 02:00,5,"Absolutely amazing product, fast shipping!"
+143,7,1,2025-10-26 10:00,3,"It works okay, nothing special."
+144,19,13,2025-07-12 03:00,1,Terrible. Do not buy this.
+145,61,34,2025-03-25 10:00,5,"Absolutely amazing product, fast shipping!"
+146,36,6,2025-12-23 18:00,3,"It works okay, nothing special."
+147,33,25,2025-07-23 19:00,3,"It works okay, nothing special."
+148,80,6,2025-12-15 15:00,5,"Absolutely amazing product, fast shipping!"
+149,45,39,2025-06-22 17:00,5,"Absolutely amazing product, fast shipping!"
+150,76,44,2025-04-18 08:00,4,"Good quality, but slightly overpriced."
+151,22,26,2025-09-27 03:00,2,Broke after a week of use.
+152,34,5,2025-04-16 22:00,3,"It works okay, nothing special."
+153,53,26,2025-07-23 06:00,4,"Good quality, but slightly overpriced."
+154,14,40,2025-12-07 15:00,2,Broke after a week of use.
+155,40,43,2025-10-31 21:00,5,"Absolutely amazing product, fast shipping!"
+156,76,17,2025-03-02 00:00,3,"It works okay, nothing special."
+157,84,16,2025-08-25 15:00,3,"It works okay, nothing special."
+158,4,2,2025-07-03 14:00,3,"It works okay, nothing special."
+159,51,1,2025-01-09 09:00,4,"Good quality, but slightly overpriced."
+160,72,36,2025-09-25 04:00,4,"Good quality, but slightly overpriced."
+161,92,18,2025-08-16 04:00,5,"Absolutely amazing product, fast shipping!"
+162,32,37,2025-05-05 01:00,3,"It works okay, nothing special."
+163,57,28,2025-02-14 17:00,4,"Good quality, but slightly overpriced."
+164,82,34,2025-03-28 15:00,3,"It works okay, nothing special."
+165,58,40,2025-04-06 19:00,5,"Absolutely amazing product, fast shipping!"
+166,89,37,2025-06-20 22:00,3,"It works okay, nothing special."
+167,67,18,2025-08-20 01:00,4,"Good quality, but slightly overpriced."
+168,48,40,2025-03-28 16:00,5,"Absolutely amazing product, fast shipping!"
+169,76,45,2025-12-17 14:00,3,"It works okay, nothing special."
+170,64,40,2025-08-07 23:00,3,"It works okay, nothing special."
+171,84,17,2025-03-09 04:00,4,"Good quality, but slightly overpriced."
+172,68,2,2025-10-11 01:00,5,"Absolutely amazing product, fast shipping!"
+173,70,7,2025-03-23 12:00,2,Broke after a week of use.
+174,46,25,2025-01-27 17:00,3,"It works okay, nothing special."
+175,92,5,2025-07-16 05:00,4,"Good quality, but slightly overpriced."
+176,59,23,2025-07-25 05:00,3,"It works okay, nothing special."
+177,70,47,2025-10-09 12:00,3,"It works okay, nothing special."
+178,33,41,2025-12-18 02:00,3,"It works okay, nothing special."
+179,57,4,2025-09-07 06:00,4,"Good quality, but slightly overpriced."
+180,7,24,2025-02-10 06:00,5,"Absolutely amazing product, fast shipping!"
+181,82,9,2025-02-03 06:00,3,"It works okay, nothing special."
+182,18,35,2025-10-29 03:00,3,"It works okay, nothing special."
+183,77,50,2025-07-21 22:00,5,"Absolutely amazing product, fast shipping!"
+184,15,39,2025-09-23 19:00,4,"Good quality, but slightly overpriced."
+185,51,41,2025-12-09 07:00,5,"Absolutely amazing product, fast shipping!"
+186,37,26,2025-08-09 18:00,5,"Absolutely amazing product, fast shipping!"
+187,31,15,2025-03-31 13:00,4,"Good quality, but slightly overpriced."
+188,55,23,2025-01-15 04:00,5,"Absolutely amazing product, fast shipping!"
+189,60,26,2025-12-16 21:00,3,"It works okay, nothing special."
+190,45,47,2025-03-13 21:00,3,"It works okay, nothing special."
+191,96,2,2025-01-26 00:00,1,Terrible. Do not buy this.
+192,69,7,2025-11-18 04:00,2,Broke after a week of use.
+193,20,33,2025-08-17 23:00,5,"Absolutely amazing product, fast shipping!"
+194,2,7,2025-08-15 06:00,3,"It works okay, nothing special."
+195,56,25,2025-02-28 03:00,3,"It works okay, nothing special."
+196,99,50,2025-11-24 03:00,2,Broke after a week of use.
+197,52,1,2025-02-22 16:00,3,"It works okay, nothing special."
+198,99,6,2025-06-30 21:00,4,"Good quality, but slightly overpriced."
+199,4,16,2025-02-01 20:00,4,"Good quality, but slightly overpriced."
+200,84,10,2025-07-22 09:00,3,"It works okay, nothing special."
+201,93,41,2025-02-24 04:00,2,Broke after a week of use.
+202,33,46,2025-11-16 00:00,3,"It works okay, nothing special."
+203,17,23,2025-07-09 08:00,1,Terrible. Do not buy this.
+204,80,19,2025-09-04 11:00,2,Broke after a week of use.
+205,86,10,2025-10-12 04:00,4,"Good quality, but slightly overpriced."
+206,87,43,2025-07-02 23:00,3,"It works okay, nothing special."
+207,10,11,2025-11-07 22:00,5,"Absolutely amazing product, fast shipping!"
+208,72,38,2025-01-20 06:00,3,"It works okay, nothing special."
+209,1,38,2025-09-14 13:00,1,Terrible. Do not buy this.
+210,29,14,2025-12-21 18:00,2,Broke after a week of use.
+211,56,13,2025-11-02 20:00,2,Broke after a week of use.
+212,91,13,2025-01-23 12:00,1,Terrible. Do not buy this.
+213,74,27,2025-07-31 14:00,5,"Absolutely amazing product, fast shipping!"
+214,78,22,2025-12-05 01:00,4,"Good quality, but slightly overpriced."
+215,70,14,2025-09-02 00:00,4,"Good quality, but slightly overpriced."
+216,48,5,2025-05-24 08:00,3,"It works okay, nothing special."
+217,95,16,2025-08-31 08:00,1,Terrible. Do not buy this.
+218,50,45,2025-01-26 00:00,2,Broke after a week of use.
+219,85,14,2025-09-08 23:00,2,Broke after a week of use.
+220,10,27,2025-08-31 10:00,5,"Absolutely amazing product, fast shipping!"
+221,35,32,2025-11-03 21:00,3,"It works okay, nothing special."
+222,37,49,2025-03-30 22:00,3,"It works okay, nothing special."
+223,77,40,2025-09-27 01:00,5,"Absolutely amazing product, fast shipping!"
+224,90,34,2025-11-16 15:00,2,Broke after a week of use.
+225,65,28,2025-08-08 16:00,3,"It works okay, nothing special."
+226,19,30,2025-09-17 13:00,3,"It works okay, nothing special."
+227,30,36,2025-08-04 20:00,5,"Absolutely amazing product, fast shipping!"
+228,68,43,2025-02-15 04:00,2,Broke after a week of use.
+229,28,48,2025-12-22 18:00,4,"Good quality, but slightly overpriced."
+230,10,29,2025-08-25 13:00,5,"Absolutely amazing product, fast shipping!"
+231,24,40,2025-03-27 10:00,3,"It works okay, nothing special."
+232,68,47,2025-02-27 18:00,1,Terrible. Do not buy this.
+233,45,46,2025-10-29 04:00,5,"Absolutely amazing product, fast shipping!"
+234,57,18,2025-08-14 02:00,5,"Absolutely amazing product, fast shipping!"
+235,12,31,2025-10-24 04:00,1,Terrible. Do not buy this.
+236,60,17,2025-07-06 06:00,2,Broke after a week of use.
+237,38,14,2025-06-15 11:00,5,"Absolutely amazing product, fast shipping!"
+238,5,47,2025-06-12 18:00,3,"It works okay, nothing special."
+239,71,28,2025-07-08 23:00,3,"It works okay, nothing special."
+240,73,23,2025-06-21 13:00,1,Terrible. Do not buy this.
+241,3,13,2025-04-10 01:00,5,"Absolutely amazing product, fast shipping!"
+242,3,1,2025-08-26 12:00,2,Broke after a week of use.
+243,41,6,2025-12-26 21:00,5,"Absolutely amazing product, fast shipping!"
+244,44,46,2025-10-15 05:00,2,Broke after a week of use.
+245,99,14,2025-02-28 06:00,3,"It works okay, nothing special."
+246,38,23,2025-03-20 08:00,2,Broke after a week of use.
+247,47,41,2025-05-12 00:00,4,"Good quality, but slightly overpriced."
+248,10,19,2025-02-14 17:00,3,"It works okay, nothing special."
+249,16,40,2025-05-20 21:00,3,"It works okay, nothing special."
+250,80,26,2025-06-19 04:00,4,"Good quality, but slightly overpriced."
+251,25,8,2025-03-17 10:00,3,"It works okay, nothing special."
+252,55,50,2025-12-17 17:00,4,"Good quality, but slightly overpriced."
+253,85,50,2025-02-05 05:00,5,"Absolutely amazing product, fast shipping!"
+254,80,13,2025-05-24 07:00,2,Broke after a week of use.
+255,6,30,2025-03-14 18:00,5,"Absolutely amazing product, fast shipping!"
+256,73,21,2025-08-21 05:00,4,"Good quality, but slightly overpriced."
+257,15,29,2025-04-21 15:00,3,"It works okay, nothing special."
+258,22,36,2025-09-02 16:00,4,"Good quality, but slightly overpriced."
+259,98,49,2025-11-13 23:00,5,"Absolutely amazing product, fast shipping!"
+260,52,8,2025-09-13 22:00,2,Broke after a week of use.
+261,29,21,2025-06-06 12:00,4,"Good quality, but slightly overpriced."
+262,2,5,2025-06-27 05:00,3,"It works okay, nothing special."
+263,47,19,2025-05-07 11:00,4,"Good quality, but slightly overpriced."
+264,80,44,2025-10-30 14:00,5,"Absolutely amazing product, fast shipping!"
+265,25,2,2025-03-22 04:00,3,"It works okay, nothing special."
+266,91,29,2025-10-13 09:00,4,"Good quality, but slightly overpriced."
+267,49,37,2025-09-03 00:00,1,Terrible. Do not buy this.
+268,14,44,2025-05-25 04:00,4,"Good quality, but slightly overpriced."
+269,89,42,2025-10-21 05:00,2,Broke after a week of use.
+270,16,3,2025-03-27 06:00,2,Broke after a week of use.
+271,12,21,2025-02-19 12:00,2,Broke after a week of use.
+272,62,11,2025-02-18 11:00,1,Terrible. Do not buy this.
+273,66,38,2025-05-01 19:00,3,"It works okay, nothing special."
+274,43,8,2025-07-08 04:00,3,"It works okay, nothing special."
+275,33,48,2025-08-01 11:00,2,Broke after a week of use.
+276,13,46,2025-04-16 08:00,5,"Absolutely amazing product, fast shipping!"
+277,99,19,2025-06-19 07:00,3,"It works okay, nothing special."
+278,26,25,2025-10-16 23:00,3,"It works okay, nothing special."
+279,2,43,2025-12-14 02:00,3,"It works okay, nothing special."
+280,55,27,2025-12-18 04:00,2,Broke after a week of use.
+281,38,13,2025-04-15 02:00,2,Broke after a week of use.
+282,53,25,2025-03-03 21:00,5,"Absolutely amazing product, fast shipping!"
+283,85,49,2025-06-27 19:00,5,"Absolutely amazing product, fast shipping!"
+284,84,49,2026-01-01 01:00,3,"It works okay, nothing special."
+285,45,21,2025-06-17 05:00,5,"Absolutely amazing product, fast shipping!"
+286,51,3,2025-06-30 03:00,2,Broke after a week of use.
+287,70,28,2025-10-31 05:00,5,"Absolutely amazing product, fast shipping!"
+288,37,18,2025-04-29 13:00,5,"Absolutely amazing product, fast shipping!"
+289,43,49,2025-05-01 19:00,3,"It works okay, nothing special."
+290,11,20,2025-10-19 22:00,5,"Absolutely amazing product, fast shipping!"
+291,54,2,2025-12-27 12:00,3,"It works okay, nothing special."
+292,63,47,2025-07-12 10:00,5,"Absolutely amazing product, fast shipping!"
+293,31,37,2025-02-26 09:00,1,Terrible. Do not buy this.
+294,88,1,2025-08-25 13:00,3,"It works okay, nothing special."
+295,42,1,2025-03-01 14:00,5,"Absolutely amazing product, fast shipping!"
+296,15,34,2025-05-22 14:00,3,"It works okay, nothing special."
+297,12,31,2025-01-07 01:00,5,"Absolutely amazing product, fast shipping!"
+298,77,35,2025-02-06 14:00,4,"Good quality, but slightly overpriced."
+299,44,17,2025-05-07 10:00,2,Broke after a week of use.
+300,70,8,2025-02-25 03:00,2,Broke after a week of use.
+301,54,48,2025-12-13 17:00,3,"It works okay, nothing special."
+302,45,20,2025-10-28 15:00,1,Terrible. Do not buy this.
+303,52,26,2025-12-15 20:00,5,"Absolutely amazing product, fast shipping!"
+304,70,5,2025-09-09 19:00,5,"Absolutely amazing product, fast shipping!"
+305,34,28,2025-01-31 12:00,2,Broke after a week of use.
+306,12,29,2025-08-11 13:00,5,"Absolutely amazing product, fast shipping!"
+307,41,37,2025-01-22 08:00,5,"Absolutely amazing product, fast shipping!"
+308,71,17,2025-01-31 19:00,4,"Good quality, but slightly overpriced."
+309,9,21,2025-02-21 21:00,3,"It works okay, nothing special."
+310,2,17,2025-06-20 08:00,3,"It works okay, nothing special."
+311,88,33,2025-08-16 01:00,3,"It works okay, nothing special."
+312,78,11,2025-03-19 13:00,5,"Absolutely amazing product, fast shipping!"
+313,64,43,2025-02-12 20:00,4,"Good quality, but slightly overpriced."
+314,80,50,2025-12-15 04:00,4,"Good quality, but slightly overpriced."
+315,93,21,2025-09-15 06:00,3,"It works okay, nothing special."
+316,23,31,2025-11-10 11:00,1,Terrible. Do not buy this.
+317,88,27,2025-05-31 19:00,2,Broke after a week of use.
+318,67,50,2025-09-03 02:00,3,"It works okay, nothing special."
+319,44,16,2025-02-10 13:00,4,"Good quality, but slightly overpriced."
+320,34,2,2025-01-24 23:00,4,"Good quality, but slightly overpriced."
+321,78,1,2025-04-20 14:00,5,"Absolutely amazing product, fast shipping!"
+322,56,7,2025-01-28 16:00,2,Broke after a week of use.
+323,21,33,2025-06-06 15:00,3,"It works okay, nothing special."
+324,9,28,2025-02-18 10:00,2,Broke after a week of use.
+325,86,44,2025-10-22 22:00,3,"It works okay, nothing special."
+326,13,22,2025-07-06 22:00,2,Broke after a week of use.
+327,95,49,2025-05-24 03:00,2,Broke after a week of use.
+328,4,45,2025-04-11 09:00,2,Broke after a week of use.
+329,90,27,2025-08-12 06:00,5,"Absolutely amazing product, fast shipping!"
+330,34,16,2025-09-04 04:00,4,"Good quality, but slightly overpriced."
+331,71,37,2025-04-28 20:00,3,"It works okay, nothing special."
+332,5,46,2025-02-06 15:00,3,"It works okay, nothing special."
+333,86,36,2025-04-09 10:00,3,"It works okay, nothing special."
+334,14,16,2025-09-09 17:00,3,"It works okay, nothing special."
+335,8,48,2025-07-13 17:00,2,Broke after a week of use.
+336,65,39,2025-12-14 12:00,2,Broke after a week of use.
+337,97,41,2025-07-11 23:00,5,"Absolutely amazing product, fast shipping!"
+338,31,13,2025-03-15 19:00,2,Broke after a week of use.
+339,69,29,2025-06-05 20:00,3,"It works okay, nothing special."
+340,82,9,2025-11-07 17:00,2,Broke after a week of use.
+341,21,5,2025-11-28 21:00,3,"It works okay, nothing special."
+342,68,33,2025-01-16 20:00,5,"Absolutely amazing product, fast shipping!"
+343,2,3,2025-07-04 18:00,3,"It works okay, nothing special."
+344,29,41,2025-05-25 04:00,2,Broke after a week of use.
+345,40,14,2025-03-05 15:00,5,"Absolutely amazing product, fast shipping!"
+346,64,28,2025-10-16 22:00,5,"Absolutely amazing product, fast shipping!"
+347,57,46,2025-07-29 05:00,2,Broke after a week of use.
+348,78,6,2025-02-04 13:00,5,"Absolutely amazing product, fast shipping!"
+349,44,19,2025-07-22 16:00,2,Broke after a week of use.
+350,24,25,2025-05-14 03:00,3,"It works okay, nothing special."
+351,34,9,2025-01-24 00:00,3,"It works okay, nothing special."
+352,14,13,2025-06-03 03:00,3,"It works okay, nothing special."
+353,4,43,2025-05-16 15:00,3,"It works okay, nothing special."
+354,44,4,2025-06-16 08:00,4,"Good quality, but slightly overpriced."
+355,41,34,2025-04-27 21:00,2,Broke after a week of use.
+356,91,26,2025-12-05 20:00,5,"Absolutely amazing product, fast shipping!"
+357,100,12,2025-06-17 01:00,5,"Absolutely amazing product, fast shipping!"
+358,18,2,2025-09-17 19:00,5,"Absolutely amazing product, fast shipping!"
+359,38,24,2025-11-18 09:00,5,"Absolutely amazing product, fast shipping!"
+360,19,27,2025-01-12 19:00,1,Terrible. Do not buy this.
+361,27,46,2025-02-06 09:00,3,"It works okay, nothing special."
+362,9,40,2025-06-28 07:00,2,Broke after a week of use.
+363,31,40,2025-05-10 20:00,1,Terrible. Do not buy this.
+364,5,28,2025-07-04 07:00,3,"It works okay, nothing special."
+365,16,27,2025-03-03 22:00,5,"Absolutely amazing product, fast shipping!"
+366,73,29,2025-07-20 11:00,4,"Good quality, but slightly overpriced."
+367,79,18,2025-03-09 21:00,3,"It works okay, nothing special."
+368,47,34,2025-02-27 21:00,4,"Good quality, but slightly overpriced."
+369,24,20,2025-10-16 12:00,3,"It works okay, nothing special."
+370,26,32,2025-07-11 12:00,5,"Absolutely amazing product, fast shipping!"
+371,4,32,2025-11-03 22:00,4,"Good quality, but slightly overpriced."
+372,59,20,2025-05-06 15:00,3,"It works okay, nothing special."
+373,13,26,2025-05-12 17:00,1,Terrible. Do not buy this.
+374,48,27,2025-10-26 03:00,4,"Good quality, but slightly overpriced."
+375,34,32,2025-01-26 02:00,2,Broke after a week of use.
+376,35,39,2025-12-10 23:00,5,"Absolutely amazing product, fast shipping!"
+377,35,5,2025-11-08 03:00,4,"Good quality, but slightly overpriced."
+378,38,38,2025-02-22 09:00,3,"It works okay, nothing special."
+379,91,29,2025-08-21 11:00,5,"Absolutely amazing product, fast shipping!"
+380,35,3,2025-01-25 22:00,3,"It works okay, nothing special."
+381,95,7,2025-02-02 20:00,4,"Good quality, but slightly overpriced."
+382,7,41,2025-07-23 22:00,4,"Good quality, but slightly overpriced."
+383,87,20,2025-02-21 07:00,4,"Good quality, but slightly overpriced."
+384,70,43,2025-09-28 15:00,2,Broke after a week of use.
+385,71,46,2025-07-09 11:00,3,"It works okay, nothing special."
+386,60,33,2025-06-30 08:00,2,Broke after a week of use.
+387,48,21,2025-08-06 01:00,3,"It works okay, nothing special."
+388,76,40,2025-08-24 01:00,3,"It works okay, nothing special."
+389,50,6,2025-04-08 09:00,2,Broke after a week of use.
+390,84,8,2025-03-23 14:00,1,Terrible. Do not buy this.
+391,5,14,2025-10-15 23:00,3,"It works okay, nothing special."
+392,100,4,2025-02-08 18:00,5,"Absolutely amazing product, fast shipping!"
+393,61,3,2025-08-24 19:00,3,"It works okay, nothing special."
+394,37,41,2025-11-02 04:00,4,"Good quality, but slightly overpriced."
+395,61,46,2025-11-15 15:00,3,"It works okay, nothing special."
+396,21,13,2025-12-04 17:00,2,Broke after a week of use.
+397,52,24,2025-10-19 01:00,3,"It works okay, nothing special."
+398,9,24,2025-09-29 22:00,5,"Absolutely amazing product, fast shipping!"
+399,11,1,2025-05-15 04:00,5,"Absolutely amazing product, fast shipping!"
+400,4,42,2025-05-29 05:00,5,"Absolutely amazing product, fast shipping!"
+401,27,29,2025-07-03 00:00,3,"It works okay, nothing special."
+402,40,23,2025-11-20 17:00,4,"Good quality, but slightly overpriced."
+403,89,37,2025-02-17 21:00,2,Broke after a week of use.
+404,41,22,2025-06-12 01:00,5,"Absolutely amazing product, fast shipping!"
+405,7,19,2025-12-01 21:00,5,"Absolutely amazing product, fast shipping!"
+406,27,50,2025-03-11 18:00,4,"Good quality, but slightly overpriced."
+407,40,3,2025-02-11 05:00,4,"Good quality, but slightly overpriced."
+408,34,35,2025-12-19 09:00,5,"Absolutely amazing product, fast shipping!"
+409,61,42,2025-09-19 12:00,5,"Absolutely amazing product, fast shipping!"
+410,31,24,2025-12-24 00:00,2,Broke after a week of use.
+411,47,3,2025-10-13 20:00,5,"Absolutely amazing product, fast shipping!"
+412,74,9,2025-10-08 00:00,5,"Absolutely amazing product, fast shipping!"
+413,80,40,2025-05-05 15:00,1,Terrible. Do not buy this.
+414,17,38,2025-09-27 22:00,2,Broke after a week of use.
+415,66,3,2025-07-12 08:00,2,Broke after a week of use.
+416,22,44,2025-05-20 03:00,1,Terrible. Do not buy this.
+417,68,5,2025-11-09 19:00,4,"Good quality, but slightly overpriced."
+418,88,40,2025-01-28 02:00,2,Broke after a week of use.
+419,72,15,2025-09-27 10:00,3,"It works okay, nothing special."
+420,44,6,2025-10-25 05:00,5,"Absolutely amazing product, fast shipping!"
+421,56,18,2025-11-18 03:00,3,"It works okay, nothing special."
+422,87,15,2025-12-05 12:00,3,"It works okay, nothing special."
+423,41,12,2025-07-15 23:00,2,Broke after a week of use.
+424,9,41,2025-10-06 07:00,2,Broke after a week of use.
+425,53,8,2025-10-10 19:00,3,"It works okay, nothing special."
+426,76,7,2025-08-13 06:00,4,"Good quality, but slightly overpriced."
+427,13,2,2025-04-13 04:00,5,"Absolutely amazing product, fast shipping!"
+428,100,40,2025-12-07 07:00,1,Terrible. Do not buy this.
+429,57,35,2025-12-01 09:00,1,Terrible. Do not buy this.
+430,36,11,2025-10-29 19:00,3,"It works okay, nothing special."
+431,14,30,2025-11-10 05:00,3,"It works okay, nothing special."
+432,29,7,2025-10-24 22:00,4,"Good quality, but slightly overpriced."
+433,24,22,2025-04-25 18:00,4,"Good quality, but slightly overpriced."
+434,60,1,2025-08-21 18:00,3,"It works okay, nothing special."
+435,1,14,2025-12-06 05:00,1,Terrible. Do not buy this.
+436,76,2,2025-07-02 13:00,2,Broke after a week of use.
+437,48,30,2025-10-14 18:00,4,"Good quality, but slightly overpriced."
+438,95,30,2025-09-06 17:00,3,"It works okay, nothing special."
+439,5,47,2025-10-24 22:00,3,"It works okay, nothing special."
+440,32,24,2025-05-18 18:00,2,Broke after a week of use.
+441,60,24,2025-03-31 21:00,2,Broke after a week of use.
+442,19,6,2025-12-04 03:00,3,"It works okay, nothing special."
+443,68,37,2025-04-04 02:00,5,"Absolutely amazing product, fast shipping!"
+444,45,12,2025-09-04 20:00,1,Terrible. Do not buy this.
+445,90,24,2025-11-28 22:00,3,"It works okay, nothing special."
+446,54,33,2025-07-24 15:00,3,"It works okay, nothing special."
+447,63,36,2025-07-25 20:00,2,Broke after a week of use.
+448,71,46,2025-07-02 08:00,3,"It works okay, nothing special."
+449,82,31,2025-12-06 06:00,5,"Absolutely amazing product, fast shipping!"
+450,1,34,2025-08-01 16:00,4,"Good quality, but slightly overpriced."
+451,10,5,2025-10-08 16:00,5,"Absolutely amazing product, fast shipping!"
+452,62,43,2025-01-03 18:00,3,"It works okay, nothing special."
+453,19,49,2025-09-08 03:00,3,"It works okay, nothing special."
+454,55,24,2025-04-10 03:00,5,"Absolutely amazing product, fast shipping!"
+455,86,19,2025-10-10 14:00,5,"Absolutely amazing product, fast shipping!"
+456,18,50,2025-10-31 11:00,2,Broke after a week of use.
+457,18,42,2025-10-18 19:00,3,"It works okay, nothing special."
+458,72,18,2025-06-10 15:00,5,"Absolutely amazing product, fast shipping!"
+459,33,46,2025-05-04 23:00,4,"Good quality, but slightly overpriced."
+460,55,43,2025-04-30 21:00,2,Broke after a week of use.
+461,20,3,2025-02-15 12:00,3,"It works okay, nothing special."
+462,42,8,2025-07-03 23:00,3,"It works okay, nothing special."
+463,96,26,2025-05-03 12:00,5,"Absolutely amazing product, fast shipping!"
+464,11,43,2025-03-26 04:00,5,"Absolutely amazing product, fast shipping!"
+465,75,41,2025-02-15 22:00,4,"Good quality, but slightly overpriced."
+466,94,15,2025-10-16 06:00,1,Terrible. Do not buy this.
+467,38,29,2025-03-27 15:00,3,"It works okay, nothing special."
+468,79,34,2025-08-22 23:00,4,"Good quality, but slightly overpriced."
+469,18,6,2025-06-13 07:00,5,"Absolutely amazing product, fast shipping!"
+470,26,26,2025-06-21 22:00,3,"It works okay, nothing special."
+471,47,46,2025-01-08 15:00,3,"It works okay, nothing special."
+472,12,2,2025-05-18 01:00,4,"Good quality, but slightly overpriced."
+473,29,10,2025-10-23 19:00,3,"It works okay, nothing special."
+474,1,6,2025-04-30 11:00,2,Broke after a week of use.
+475,78,11,2025-11-28 10:00,4,"Good quality, but slightly overpriced."
+476,83,26,2025-05-22 07:00,4,"Good quality, but slightly overpriced."
+477,27,29,2025-05-23 14:00,5,"Absolutely amazing product, fast shipping!"
+478,52,43,2025-07-04 23:00,2,Broke after a week of use.
+479,87,50,2025-07-21 07:00,3,"It works okay, nothing special."
+480,49,14,2025-05-22 16:00,1,Terrible. Do not buy this.
+481,84,25,2025-03-06 18:00,1,Terrible. Do not buy this.
+482,27,28,2025-12-31 11:00,2,Broke after a week of use.
+483,77,25,2025-09-21 11:00,2,Broke after a week of use.
+484,24,45,2025-08-21 07:00,4,"Good quality, but slightly overpriced."
+485,4,20,2025-03-11 06:00,3,"It works okay, nothing special."
+486,60,26,2025-07-19 08:00,3,"It works okay, nothing special."
+487,68,6,2025-04-20 15:00,2,Broke after a week of use.
+488,94,41,2025-09-26 07:00,3,"It works okay, nothing special."
+489,39,32,2025-05-22 14:00,2,Broke after a week of use.
+490,76,28,2025-06-21 19:00,5,"Absolutely amazing product, fast shipping!"
+491,82,49,2025-03-19 18:00,4,"Good quality, but slightly overpriced."
+492,24,15,2025-07-12 17:00,4,"Good quality, but slightly overpriced."
+493,63,45,2025-10-13 00:00,4,"Good quality, but slightly overpriced."
+494,48,33,2025-01-12 07:00,2,Broke after a week of use.
+495,45,35,2025-09-19 03:00,2,Broke after a week of use.
+496,36,20,2025-01-05 05:00,3,"It works okay, nothing special."
+497,50,19,2025-09-09 02:00,2,Broke after a week of use.
+498,3,40,2025-08-31 01:00,4,"Good quality, but slightly overpriced."
+499,2,18,2025-06-29 22:00,3,"It works okay, nothing special."
+500,44,32,2025-07-09 03:00,3,"It works okay, nothing special."

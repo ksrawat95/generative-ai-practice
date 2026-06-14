@@ -1,0 +1,14 @@
+# Requirements for Project 1: RAG Data Pipeline
+# We use sentence-transformers to create mathematical embeddings locally without API keys.
+sentence-transformers>=2.2.2
+
+# ChromaDB is a lightweight vector database that runs completely locally.
+chromadb>=0.4.0
+
+# Numpy for basic vector operations
+numpy>=1.22.0
+
+# For Gemini API LLM generation
+google-genai
+python-dotenv
+

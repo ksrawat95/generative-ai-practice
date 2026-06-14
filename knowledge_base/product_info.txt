@@ -1,0 +1,14 @@
+SaaSify Product Documentation
+
+Product Name: SaaSify
+Version: 4.2 (LTS)
+Release Date: January 15, 2026
+
+Overview:
+SaaSify is a serverless application framework that automatically converts Excel spreadsheets (.xlsx) and CSV files into robust, production-ready PostgreSQL databases and RESTful API endpoints in under 5 minutes.
+
+Features:
+- Auto-schema inference: Inspects spreadsheets and maps columns to database types.
+- REST API Generation: Automatically creates GET, POST, PUT, DELETE endpoints for all tables.
+- Authentication: Built-in OAuth2 support out of the box.
+- Databricks Integration: Supports direct exporting to Databricks Lakehouse tables.

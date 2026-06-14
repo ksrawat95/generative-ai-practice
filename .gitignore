@@ -1,0 +1,22 @@
+# Virtual Environments
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Secrets and Keys (CRITICAL TO IGNORE)
+.env
+*.env
+
+# Local Databases & Vector Stores
+local_chroma_db/
+practice_chroma_db/
+chroma.sqlite3
+
+# IDE and Editor Files
+.vscode/
+.idea/
+
+# Large log files
+install_log.txt
+*.log

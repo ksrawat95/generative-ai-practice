@@ -1,0 +1,101 @@
+customer_id,name,city,loyalty_tier,account_age_days
+1,Joseph Johnson,Los Angeles,Silver,608
+2,James Johnson,Seattle,Platinum,436
+3,Thomas Brown,Chicago,Gold,94
+4,Jennifer Martinez,Seattle,Gold,1419
+5,Patricia Johnson,Austin,Platinum,785
+6,Charles Davis,Seattle,Bronze,1202
+7,Jessica Johnson,Boston,Platinum,731
+8,Michael Martinez,New York,Platinum,646
+9,Barbara Miller,Seattle,Gold,1286
+10,Sarah Martinez,Boston,Silver,1243
+11,Robert Miller,Los Angeles,Gold,387
+12,Susan Brown,Seattle,Bronze,100
+13,James Johnson,Boston,Bronze,723
+14,Charles Rodriguez,Los Angeles,Gold,931
+15,William Davis,Austin,Platinum,251
+16,Mary Davis,Houston,Silver,543
+17,Thomas Smith,Boston,Silver,1180
+18,Susan Jones,Chicago,Silver,732
+19,Mary Garcia,Houston,Silver,203
+20,Patricia Miller,New York,Platinum,1161
+21,Joseph Johnson,Austin,Platinum,171
+22,Mary Garcia,Austin,Silver,903
+23,Michael Williams,Austin,Silver,225
+24,Charles Williams,Miami,Gold,71
+25,Michael Martinez,New York,Platinum,1086
+26,Jessica Williams,Miami,Gold,75
+27,Karen Miller,Chicago,Gold,412
+28,Joseph Jones,Chicago,Bronze,1019
+29,Richard Williams,Austin,Silver,1162
+30,Joseph Rodriguez,Houston,Bronze,85
+31,Mary Davis,Seattle,Bronze,1171
+32,James Brown,Chicago,Silver,743
+33,Thomas Miller,Chicago,Gold,781
+34,Sarah Johnson,Boston,Gold,761
+35,Susan Smith,Houston,Gold,520
+36,Richard Williams,Boston,Gold,100
+37,Charles Williams,Houston,Bronze,1286
+38,Thomas Jones,Austin,Platinum,554
+39,John Johnson,Miami,Platinum,207
+40,Susan Brown,Miami,Platinum,1489
+41,Robert Miller,Miami,Bronze,856
+42,Charles Martinez,New York,Platinum,312
+43,William Smith,New York,Silver,1085
+44,Joseph Miller,Austin,Platinum,878
+45,Linda Smith,Chicago,Silver,1367
+46,Patricia Davis,Seattle,Gold,886
+47,Richard Jones,Houston,Silver,224
+48,Mary Garcia,Houston,Platinum,1236
+49,Patricia Jones,Chicago,Silver,262
+50,Karen Jones,New York,Silver,1021
+51,Mary Williams,Miami,Platinum,1034
+52,Susan Johnson,Chicago,Platinum,1104
+53,Barbara Smith,Miami,Gold,1446
+54,Joseph Smith,Chicago,Platinum,1245
+55,William Jones,Houston,Platinum,1331
+56,Charles Rodriguez,Boston,Gold,29
+57,Jennifer Jones,Chicago,Silver,1092
+58,Jessica Miller,Miami,Gold,84
+59,Charles Miller,Houston,Gold,85
+60,Jennifer Miller,Seattle,Gold,255
+61,Patricia Garcia,Chicago,Bronze,1484
+62,William Williams,Seattle,Bronze,710
+63,Richard Garcia,Miami,Gold,248
+64,Michael Davis,Chicago,Bronze,397
+65,James Garcia,New York,Gold,853
+66,Jennifer Davis,Houston,Gold,221
+67,Thomas Smith,Los Angeles,Gold,802
+68,Charles Johnson,Austin,Bronze,397
+69,Susan Williams,Miami,Gold,72
+70,Charles Johnson,Boston,Bronze,230
+71,Patricia Martinez,Austin,Gold,435
+72,Thomas Smith,Seattle,Platinum,638
+73,Robert Martinez,New York,Bronze,990
+74,Richard Jones,Houston,Bronze,1356
+75,David Williams,Seattle,Gold,967
+76,Thomas Rodriguez,Austin,Bronze,658
+77,Thomas Jones,Houston,Gold,65
+78,Susan Jones,Houston,Platinum,198
+79,Richard Smith,Miami,Platinum,183
+80,Susan Rodriguez,Miami,Silver,615
+81,Karen Martinez,Boston,Bronze,660
+82,Jessica Miller,Miami,Gold,1151
+83,Jessica Williams,Chicago,Silver,1063
+84,Thomas Jones,Houston,Bronze,1230
+85,William Williams,Miami,Platinum,149
+86,John Johnson,Boston,Gold,389
+87,Thomas Martinez,New York,Gold,461
+88,Elizabeth Martinez,Boston,Silver,1036
+89,Karen Smith,Miami,Gold,1342
+90,James Davis,Seattle,Bronze,1169
+91,Joseph Williams,Houston,Bronze,140
+92,Susan Brown,New York,Platinum,755
+93,Karen Miller,Los Angeles,Bronze,697
+94,Elizabeth Brown,Miami,Silver,718
+95,Linda Jones,Chicago,Bronze,1370
+96,James Jones,New York,Silver,555
+97,Richard Jones,New York,Gold,284
+98,Robert Miller,Miami,Silver,1336
+99,Jennifer Williams,Houston,Gold,77
+100,Elizabeth Garcia,Miami,Silver,648
